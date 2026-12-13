@@ -1,0 +1,27 @@
+# MINUTES — AUBE Marketing Launch Meeting
+
+- **Date:** Today, year 7419 (exact calendar date not specified in the transcript).
+- **Participants:** Project Manager (meeting lead), Marek (Manager), Léo (Marketing), Sofia (Designer).
+
+## DECISIONS
+
+- The final retail price for the AUBE bedside lamp is **€79**, not €89.
+- The photo shoot will take place in **14 days**, instead of 11 days.
+- The advertising budget is set at **€12,000**, subject to approval by the Finance Department.
+- The photos must be delivered within three weeks at the latest to allow enough time to prepare the launch visuals.
+
+## ACTIONS
+
+| What | Who | By when |
+|------|-----|---------|
+| Confirm the photo shoot date with the photographer. | Project Manager | As soon as possible |
+| Write and send the photo shoot brief. | Sofia | Within 1 week |
+| Prepare and send the revised advertising budget breakdown. | Léo | Within 4 days |
+| Obtain approval for the €12,000 advertising budget from Finance. | Marek | Within 8 days |
+| Send the influencer list with a cost estimate. | Léo | Within 8 days |
+| Deliver the 3 matt brass prototypes for the photo shoot. | Thomas | In 9 days |
+
+## OPEN ISSUES
+
+- The influencer strategy has not been decided. The team will decide whether to pay influencers or send them lamps after receiving Léo's list and cost estimate and once the advertising budget has been approved.
+
